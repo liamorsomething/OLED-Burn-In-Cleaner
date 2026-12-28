@@ -63,6 +63,8 @@ keyPassword=your-key-password
 
 The `signing/` folder, keystores, and `keystore.properties` are ignored by Git. Never commit them. Without this file, Gradle creates an unsigned release APK. Keep the keystore safe: Android only accepts updates signed with the same key.
 
+The prebuilt signed APK is kept at `release/OLED-Burn-In-Cleaner-1.0.0.apk` and attached to the matching GitHub release by the manual **Attach release APK** workflow (`.github/workflows/attach-release-apk.yml`).
+
 ## Security and privacy
 
 - The manifest requests **no permissions**, including no `INTERNET` permission. The app cannot access the network.
@@ -82,5 +84,7 @@ app/src/main/java/com/liamorsomething/oledcleaner/
 app/src/main/res/     Layouts, colors, strings, icons, drawables
 app/build.gradle      App module, release signing, R8, lint settings
 gradle/               Gradle 8.9 wrapper with SHA-256 checksum
+release/              Prebuilt signed APK attached to the GitHub release
+.github/workflows/    Manual workflow that uploads the release APK
 signing/              Local release keystore and properties (ignored by Git)
 ```
