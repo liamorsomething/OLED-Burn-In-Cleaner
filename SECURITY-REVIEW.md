@@ -45,6 +45,7 @@ None.
 - Zero third-party runtime dependencies; only the Android framework is packaged.
 - Gradle 8.9 wrapper is pinned with `distributionSha256Sum`; Android Gradle Plugin is pinned to 8.7.3.
 - Dependency repositories are restricted in `settings.gradle` to Google Maven and Maven Central.
+- The manual release-asset upload workflow (`.github/workflows/attach-release-apk.yml`) uses a commit-pinned checkout action, `persist-credentials: false`, and job-scoped `contents: write`.
 - `signing/`, keystores, `keystore.properties`, build output, and R8 mapping files are ignored by Git.
 - Safety guardrails: a photosensitivity and supervision warning appears before each session; maximum session length is 45 minutes; color changes are slow (about 1 Hz per pixel or less, below the 3 Hz photosensitivity range); an End button and Back key stop a session; a confirmation dialog is required before full-screen patterns start.
 
