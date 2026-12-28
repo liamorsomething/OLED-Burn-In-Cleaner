@@ -1,0 +1,17 @@
+# Android build output
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+
+# Local release signing material (never commit)
+signing/
+keystore.properties
+*.jks
+*.keystore
+
+# Build artifacts copied for publishing
+dist/

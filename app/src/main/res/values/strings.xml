@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OLED Burn-In Cleaner</string>
+
+    <string name="eyebrow">OLED PIXEL CARE</string>
+    <string name="hero_title">OLED Burn-In\nCleaner</string>
+    <string name="hero_subtitle">Full-screen color patterns that help even out OLED wear and reduce light image retention.</string>
+
+    <string name="how_title">How it works</string>
+    <string name="how_body">OLED burn-in is uneven wear of the pixels. Full-screen color cycling can help even out small differences and ease temporary image retention. It cannot repair permanent hardware damage.</string>
+
+    <string name="section_pattern">Choose a pattern</string>
+    <string name="section_length">Session length</string>
+    <string name="length_unit">minutes</string>
+
+    <string name="mode_cycle_title">RGB Cycle</string>
+    <string name="mode_cycle_desc">Full-screen red, green, blue, yellow, cyan, and magenta fields.</string>
+    <string name="mode_sweep_title">Color Sweep</string>
+    <string name="mode_sweep_desc">Seven pure colors move across the screen in a continuous wave.</string>
+    <string name="mode_mosaic_title">Pixel Mosaic</string>
+    <string name="mode_mosaic_desc">Red, green, blue, and white tiles drift diagonally over each pixel.</string>
+    <string name="mode_option_a11y">%1$s. %2$s</string>
+
+    <plurals name="duration_chip_a11y">
+        <item quantity="one">%1$d minute</item>
+        <item quantity="other">%1$d minutes</item>
+    </plurals>
+
+    <string name="step_one" translatable="false">1</string>
+    <string name="step_two" translatable="false">2</string>
+    <string name="duration_5" translatable="false">5</string>
+    <string name="duration_10" translatable="false">10</string>
+    <string name="duration_15" translatable="false">15</string>
+    <string name="duration_30" translatable="false">30</string>
+    <string name="duration_45" translatable="false">45</string>
+    <string name="warning_bang" translatable="false">!</string>
+    <string name="bullet" translatable="false">•</string>
+    <string name="timer_placeholder" translatable="false">15:00</string>
+
+    <string name="brightness_title">Maximum brightness</string>
+    <string name="brightness_desc">Uses full screen brightness during the session. Turn off for a dimmer wash.</string>
+    <string name="a11y_brightness_toggle">Maximum brightness</string>
+
+    <string name="safety_short">Bright or changing colors can trigger seizures in some people. Keep the phone plugged in and stay nearby. Stop if you feel unwell.</string>
+    <string name="start_session">Start cleaning session</string>
+    <string name="privacy_note">No internet permission. No ads. No tracking.</string>
+
+    <string name="confirm_eyebrow">BEFORE YOU START</string>
+    <string name="confirm_title">Ready to refresh your screen?</string>
+    <plurals name="confirm_body">
+        <item quantity="one">A %1$s session will run for %2$d minute at %3$s brightness. Keep the phone in view with the screen facing you.</item>
+        <item quantity="other">A %1$s session will run for %2$d minutes at %3$s brightness. Keep the phone in view with the screen facing you.</item>
+    </plurals>
+    <string name="brightness_max">maximum</string>
+    <string name="brightness_comfort">comfortable</string>
+    <string name="confirm_warning">Photosensitivity warning: bright or changing colors can trigger seizures in some people. Do not use this app if you have photosensitive epilepsy. Stop if you feel dizzy or unwell.</string>
+    <string name="confirm_tip_1">Keep the phone plugged in and stay nearby.</string>
+    <string name="confirm_tip_2">Do not use while driving or operating machinery. The phone may feel warm; that is normal.</string>
+    <string name="confirm_start">Start session</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="session_hint">Tap the screen to show or hide controls</string>
+    <string name="end_session">End</string>
+    <string name="a11y_pattern">Cleaning pattern animation</string>
+
+    <string name="complete_eyebrow">ALL DONE</string>
+    <string name="complete_title">Session complete</string>
+    <plurals name="complete_body">
+        <item quantity="one">Your %1$s session for %2$d minute is finished. Screen brightness is back to normal. Take a break before the next session.</item>
+        <item quantity="other">Your %1$s session for %2$d minutes is finished. Screen brightness is back to normal. Take a break before the next session.</item>
+    </plurals>
+    <string name="done">Done</string>
+</resources>
