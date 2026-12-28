@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FF070A0F</color>
+    <color name="surface">#FF10161F</color>
+    <color name="surface_pressed">#FF17232D</color>
+    <color name="stroke">#FF22313E</color>
+    <color name="text_primary">#FFF2F7F6</color>
+    <color name="text_secondary">#FFA9B9C0</color>
+    <color name="text_muted">#FF81939C</color>
+
+    <color name="accent">#FF2DE2C4</color>
+    <color name="accent_strong">#FF7BF2D6</color>
+    <color name="accent_dim">#FF143A37</color>
+    <color name="accent_dark_text">#FF041714</color>
+    <color name="option_icon_bg">#FF0C2423</color>
+    <color name="option_icon_stroke">#FF1C4B48</color>
+
+    <color name="chip_bg">#FF111923</color>
+    <color name="chip_stroke">#FF2A3A47</color>
+
+    <color name="warning">#FFFFC857</color>
+    <color name="warning_text">#FFFFE2A8</color>
+    <color name="warning_bg">#FF251C0F</color>
+    <color name="warning_stroke">#FF5C4720</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="session_pill">#D9070C12</color>
+    <color name="session_pill_stroke">#38FFFFFF</color>
+    <color name="hint_pill">#B3070C12</color>
+    <color name="hint_pill_stroke">#26FFFFFF</color>
+    <color name="end_button">#D90B1118</color>
+    <color name="end_button_stroke">#55FFFFFF</color>
+    <color name="dialog_stroke">#FF263846</color>
+
+    <color name="icon_bg">#FF07100F</color>
+    <color name="icon_circle">#FF112825</color>
+    <color name="icon_red">#FFFF5D6C</color>
+    <color name="icon_green">#FF2DE2C4</color>
+    <color name="icon_blue">#FF5A9CFF</color>
+</resources>
